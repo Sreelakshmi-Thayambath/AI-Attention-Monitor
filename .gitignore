@@ -6,3 +6,5 @@ results.csv
 
 venv/
 .env
+
+yolov8n.pt
